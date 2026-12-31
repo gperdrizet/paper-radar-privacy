@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — paper-radar</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+  footer { margin-top: 2rem; font-size: 0.85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — paper-radar</h1>
+<p><em>Effective date: December 31, 2026</em></p>
+
+<p>paper-radar is a personal application operated by George Perdrizet that
+surveys publicly available research and software releases, generates draft
+social-media posts from those surveys, and posts approved drafts to the
+operator's own LinkedIn account via the official LinkedIn API.</p>
+
+<h2>Data the application accesses</h2>
+<ul>
+  <li><strong>LinkedIn account data:</strong> the operator's own LinkedIn member
+  ID and OAuth access token, obtained solely through LinkedIn's official
+  authorization flow with the operator's explicit consent (scopes:
+  <code>openid profile w_member_social</code>).</li>
+  <li><strong>Draft post content:</strong> text drafted by the application from
+  publicly available sources (arXiv papers, public code repositories, public
+  release feeds), which the operator reviews before anything is posted.</li>
+</ul>
+
+<h2>Data the application does not collect</h2>
+<ul>
+  <li>No data from any user other than the operator.</li>
+  <li>No analytics, tracking, or profiling of any kind.</li>
+  <li>No data is sold, shared, or transferred to third parties.</li>
+  <li>No engagement or audience data is collected (the LinkedIn API does not
+  provide it for this use case).</li>
+</ul>
+
+<h2>Data storage and security</h2>
+<p>All credentials and tokens are stored locally on the operator's own
+machine, outside of any code repository, with restricted file permissions.
+They are never transmitted to any server other than LinkedIn's official API
+endpoints.</p>
+
+<h2>Changes</h2>
+<p>Any material change to this policy will be reflected on this page with an
+updated effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:george@perdrizet.org">george@perdrizet.org</a></p>
+
+<footer>paper-radar — personal research radar. Not affiliated with LinkedIn
+Corporation beyond use of its official public API.</footer>
+</body>
+</html>
